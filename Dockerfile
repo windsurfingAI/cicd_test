@@ -1,5 +1,3 @@
-Dockerfile
-
 # Étape 1 : Image de base légère
 FROM python:3.13-slim
 
