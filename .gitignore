@@ -1,0 +1,32 @@
+# === Clés API et Secrets (TRÈS IMPORTANT) ===
+.env
+.env.*
+secrets.toml
+
+# === Environnements Virtuels Python ===
+.venv/
+venv/
+env/
+ENV/
+pyvenv.cfg
+
+# === Fichiers temporaires Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# === Streamlit ===
+.streamlit/config.toml
+.streamlit/secrets.toml
+
+# === Docker ===
+.dockerignore
+# Note : On garde généralement le Dockerfile et docker-compose.yml sur Git,
+# mais on ignore les données de volumes si vous en créez plus tard :
+# docker_data/
+
+# === Fichiers Système ===
+.DS_Store
+Thumbs.db

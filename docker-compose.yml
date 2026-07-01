@@ -1,0 +1,17 @@
+services:
+  streamlit-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ghcr.io/${GITHUB_REPOSITORY:-mon-user/mon-app}:latest
+    container_name: streamlit_app_container
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    environment:
+      - PYTHONUNBUFFERED=1
+    # Optionnel en dév : monter le dossier pour le live-reload
+    # volumes:
+    #   - ./app.py:/app/app.py
+    restart: unless-stopped
